@@ -1,0 +1,116 @@
+body{
+    background-color:black;
+    padding: 0px;
+    margin: 0px;
+    
+    
+    
+    
+
+    
+    
+}
+
+
+#About{
+    
+    background-color: #251D3A;
+    
+    padding: 40px;
+    text-align: end;
+  
+
+    
+
+}
+ #About a {
+      text-decoration: none;
+      padding: 12px;
+      
+      margin:92px;
+      font-size: 18px;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+
+    #About a:hover{
+        background-color: black;
+        color: blue;
+
+        
+        border-radius: 12px;
+    }
+    #s{
+        background-color: rgb(143, 206, 18);
+        
+        border-radius: 18px
+    }
+    #coding{
+        
+        color: white;
+        padding: 85px;
+        margin-top: 18px;
+        
+        font-size: 20px;
+        
+    }
+    #img{
+        background-color: black;
+        padding: 20px;
+        
+        
+        margin-top: 12px;
+        
+        
+        display: flex;
+        justify-content: center;
+        border-radius: 20px;
+        
+
+
+    }
+    #A{
+    
+    border:rgb(7, 87, 126);
+    overflow: hidden;
+    border: 2px solid#7ab116;
+    border-radius: 20px;
+    }
+    #H{
+    
+    border:rgb(7, 87, 126);
+    overflow: hidden;
+    border: 2px solid#7ab116;
+    border-radius: 20px;
+    }
+    
+
+    #club{
+        background-color: #100e22;
+        color: white;
+        padding: 122px;
+        height: 40vh;
+    }
+    .c{
+        background-color: #1c1755;
+        color: yellow;
+
+        padding: 82px;
+        text-align: center;
+        justify-content: center;
+        border-radius: 90px;
+    }
+
+
+
+
+    .footer{
+        background-color:#413e64;
+        color: white;
+        padding: 42px;
+        
+        text-align: center;
+        justify-content: center;
+    }
+
